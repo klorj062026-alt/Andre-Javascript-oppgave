@@ -29,8 +29,6 @@ function erPartall(tall) {
   if (tall % 2 === 0) {
     return "Partall";
   } else return "Oddetall";
-  {
-  }
 }
 
 console.log(erPartall(tall));
@@ -49,16 +47,11 @@ Eksempel: "Dette er kult" skal returnere "DETTE ER KULT!"
 
 // Skriv koden for oppgave 2 her
 
-const tekst = "Dette er kult";
-
-function storeBkstv() {
-  let storeBokstaver = tekst.toUpperCase();
-  {
-    console.log(storeBokstaver);
-  }
+function storeBkstv(tekst) {
+  return tekst.toUpperCase();
 }
 
-storeBkstv();
+console.log(storeBkstv("Dette er kult!"));
 
 /******************************************************************************
 3.
@@ -84,28 +77,28 @@ Hvis ingen timeverdi mottas, skal funksjonen returnere en feilmelding.
 
 // Skriv koden for oppgave 3 her
 
-let tidPaaDoegn = 0;
+let tid = 23;
 const navn = "Nils";
 
-function hilsen(tidPaaDoegn) {
-  if (typeof tidPaaDoegn !== "number") {
+function hilsen(navn, tid) {
+  if (typeof tid !== "number") {
     return `Feilmelding`;
-  } else if (tidPaaDoegn < 0) {
+  } else if (tid < 0) {
     return `Ugyldig tid`;
-  } else if (tidPaaDoegn > 23) {
+  } else if (tid > 23) {
     return `Ugyldig tid`;
-  } else if (tidPaaDoegn >= 23) {
-    return `God kveld ${navn}`;
-  } else if (tidPaaDoegn >= 17) {
-    return `God kveld ${navn}`;
-  } else if (tidPaaDoegn >= 11) {
-    return `God dag ${navn}`;
-  } else if (tidPaaDoegn >= 0) {
-    return `God morgen ${navn}`;
+  } else if (tid >= 18) {
+    return `God kveld ` + navn;
+  } else if (tid >= 12) {
+    return `God dag ` + navn;
+  } else if (tid >= 6) {
+    return `God morgen ` + navn;
+  } else {
+    return `God natt ` + navn;
   }
 }
 
-console.log(hilsen(tidPaaDoegn));
+console.log(hilsen(navn, tid));
 
 /******************************************************************************
 4.
