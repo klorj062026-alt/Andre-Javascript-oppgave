@@ -115,11 +115,7 @@ Eksempel 2: ["En", "To", "Tre", "Fire", "Fem", "Seks"] skal returnere
 
 ******************************************************************************/
 
-// Skriv koden for oppgave 4 her
-
 // Eksempel 1
-
-const myExample = ["Rød", "Grønn", "Blå", "Gul"];
 
 function reduceArr(arrayExample) {
   arrayExample.shift();
@@ -128,19 +124,11 @@ function reduceArr(arrayExample) {
   return arrayExample;
 }
 
-console.log(reduceArr(myExample));
+const arr1 = ["Rød", "Grønn", "Blå", "Gul"];
+const arr2 = ["En", "To", "Tre", "Fire", "Fem", "Seks"];
 
-// Eksempel 2
-
-const myExample2 = ["En", "To", "Tre", "Fire", "Fem", "Seks"];
-
-function reduceArr2(arrayExample2) {
-  arrayExample2.shift();
-  arrayExample2.pop();
-  return arrayExample2;
-}
-
-console.log(reduceArr2(myExample2));
+console.log(reduceArr(arr1));
+console.log(reduceArr(arr2));
 
 /******************************************************************************
 5.
@@ -163,38 +151,19 @@ Eksempel 3: "   vanskelig        " skal returnere "gøy".
 
 // Skriv koden for oppgave 5 her
 
+function fixEx(tekstfix) {
+  tekstfix = tekstfix.trim();
+  tekstfix = tekstfix.replace("vanskelig", "gøy");
+
+  return tekstfix;
+}
 const ex1 = "  Javascript er vanskelig   ";
-
-function fixEx1(ex1) {
-  ex1 = ex1.trim();
-  ex1 = ex1.replace("vanskelig", "gøy");
-
-  return ex1;
-}
-
-console.log(fixEx1(ex1));
-
 const ex2 = " Det er vanskelig å bruke metoder ";
-
-function fixEx2(ex2) {
-  ex2 = ex2.trim();
-  ex2 = ex2.replace("vanskelig", "gøy");
-
-  return ex2;
-}
-
-console.log(fixEx2(ex2));
-
 const ex3 = "   vanskelig        ";
 
-function fixEx3(ex3) {
-  ex3 = ex3.trim();
-  ex3 = ex3.replace("vanskelig", "gøy");
-
-  return ex3;
-}
-
-console.log(fixEx2(ex3));
+console.log(fixEx(ex1));
+console.log(fixEx(ex2));
+console.log(fixEx(ex3));
 
 /******************************************************************************
 6.
