@@ -210,13 +210,6 @@ console.log(items);
 // Steg 4
 const alterArr = items.join(" | ");
 
-const itemsTwo = ["Bok", "Penn", "Notatbok", "Viskelær", "Blyant", "Markør"];
-
-const whyTF = itemsTwo.shift();
-itemsTwo.splice(2, 1, "linjal").splice(0, 2, "Markeringspenn").join("|");
-
-console.log(itemsTwo);
-
 /******************************************************************************
 7.
 
