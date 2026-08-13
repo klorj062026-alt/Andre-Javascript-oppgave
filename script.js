@@ -189,6 +189,10 @@ Ekstra utfordring: Lag et nytt array som kun inkluderer elementer som inneholder
 
 // Skriv koden for oppgave 6 her
 
+// Bruker metodene .shift() og .splice() for å fjerne element i array og legge til nye elementer. .Splice(2,3 og 0, 2) Fjerner elementene mens .splice("Linjal" og "Markeringspenn") legger til i hver sin metode.
+
+// const alterArr = items.join(" | "); legger sammen elementene til EN string
+
 // Steg 1
 
 items.shift();
@@ -197,13 +201,13 @@ console.log(items);
 
 // Steg 2
 
-items.splice(2, 1, "linjal");
+items.splice(2, 1, "Linjal");
 
 console.log(items);
 
 // Steg 3
 
-items.splice(0, 2, "markeringspenn");
+items.splice(0, 2, "Markeringspenn");
 console.log(items);
 
 // Steg 4
