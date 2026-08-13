@@ -23,16 +23,10 @@ funksjonen)
 
 // Skriv koden for oppgave 1 her
 
-const tall = 2;
+// Arrow funksjon som tar imot ett tall-parametere(erPartall(parameter)), bruker en modulo-operator(%) og returnerer en ternary-operator (?- er dette sant?). Hvis den er sann, er det ett partall, hvis ikke er det et oddetall.
 
-function erPartall(tall) {
-  if (tall % 2 === 0) {
-    return "Partall";
-  } else return "Oddetall";
-}
-
-console.log(erPartall(tall));
-
+let erPartall = (tall) => (tall % 2 === 0 ? "Partall" : "Oddetall");
+console.log(erPartall(2));
 /******************************************************************************
 2.
 
@@ -45,13 +39,11 @@ Eksempel: "Dette er kult" skal returnere "DETTE ER KULT!"
 
 ******************************************************************************/
 
-// Skriv koden for oppgave 2 her
+// Arrow funksjon som tar imot en string-parameter: (storeBkstv2("string")) og returnerer en method (.toUpperCase(også kalt dot notation)) + "!" Som gjør at det blir store bokstaver.
 
-function storeBkstv(tekst) {
-  return tekst.toUpperCase();
-}
+let storeBkstv2 = (tekst) => tekst.toUpperCase() + "!";
 
-console.log(storeBkstv("Dette er kult!"));
+console.log(storeBkstv2("Dette er kult"));
 
 /******************************************************************************
 3.
@@ -76,6 +68,8 @@ Hvis ingen timeverdi mottas, skal funksjonen returnere en feilmelding.
 ******************************************************************************/
 
 // Skriv koden for oppgave 3 her
+
+// En funksjon som tar imot to variabler/parameter (tid + navn). Derettet blir den sjekket i fi/else if statements som sjekker om den er true, når en er true, returnerer den en melding, hvis ikke fortsetter den til den treffer noe. Hvis tid variabelen ikke er ett tall, er over 23 eller under 0 så returnerer den feilmelding.
 
 let tid = 23;
 const navn = "Nils";
@@ -117,6 +111,8 @@ Eksempel 2: ["En", "To", "Tre", "Fire", "Fem", "Seks"] skal returnere
 
 // Eksempel 1
 
+// En funksjon som bruker .shift() og .pop(). To metoder som brukes på arrays for å fjerne det første og det siste  elementet i arrayen.
+
 function reduceArr(arrayExample) {
   arrayExample.shift();
   arrayExample.pop();
@@ -150,6 +146,9 @@ Eksempel 3: "   vanskelig        " skal returnere "gøy".
 ******************************************************************************/
 
 // Skriv koden for oppgave 5 her
+
+// Funksjon med to metoder .trim og .replace. .trim fjerner mellomrom(whitespace) i en string, mens .replace bytter ut en del av stringen.
+// Ps de returnerer en ny string (immutable), som betyr at de ikke endrer originalen.
 
 function fixEx(tekstfix) {
   tekstfix = tekstfix.trim();
